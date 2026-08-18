@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" role="img" aria-label="Skemë teknike: nga kërkesat te krahasimi i zgjidhjeve dhe vlerësimi.">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101B17"/>
+      <stop offset="100%" stop-color="#0B1512"/>
+    </linearGradient>
+    <linearGradient id="sweep3" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#43856E"/>
+      <stop offset="100%" stop-color="#C3A25A"/>
+    </linearGradient>
+    <linearGradient id="mod" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#43856E" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#43856E" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="modGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C3A25A" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#C3A25A" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="halo3" cx="62%" cy="18%" r="60%">
+      <stop offset="0%" stop-color="#43856E" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#43856E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="720" height="540" fill="url(#bg3)"/>
+  <rect width="720" height="540" fill="url(#halo3)"/>
+
+  <!-- drafting grid -->
+  <g stroke="#F5F2E9" stroke-opacity="0.045" stroke-width="1">
+    <path d="M40 0v540M120 0v540M200 0v540M280 0v540M360 0v540M440 0v540M520 0v540M600 0v540M680 0v540"/>
+    <path d="M0 60h720M0 140h720M0 220h720M0 300h720M0 380h720M0 460h720"/>
+  </g>
+
+  <!-- routed connections, drawn at right angles like a schematic -->
+  <g fill="none" stroke="#43856E" stroke-opacity="0.5" stroke-width="1.4">
+    <path d="M210 178h30v-40h30"/>
+    <path d="M210 178h30v110h30"/>
+    <path d="M400 138h30v75h30"/>
+    <path d="M400 288h30v-75h30"/>
+    <path d="M145 310v-94"/>
+    <path d="M210 348h125v-22"/>
+  </g>
+
+  <!-- modules -->
+  <g>
+    <rect x="80"  y="140" width="130" height="76" rx="8" fill="url(#mod)" stroke="#43856E" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="270" y="100" width="130" height="76" rx="8" fill="url(#mod)" stroke="#43856E" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="270" y="250" width="130" height="76" rx="8" fill="url(#mod)" stroke="#43856E" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="460" y="175" width="140" height="76" rx="8" fill="url(#modGold)" stroke="#C3A25A" stroke-opacity="0.6" stroke-width="1.4"/>
+    <rect x="80"  y="310" width="130" height="76" rx="8" fill="url(#mod)" stroke="#43856E" stroke-opacity="0.4" stroke-width="1.4"/>
+  </g>
+
+  <g fill="#F5F2E9" fill-opacity="0.62" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.4">
+    <text x="100" y="184">KËRKESAT</text>
+    <text x="290" y="144">ZGJIDHJA A</text>
+    <text x="290" y="294">ZGJIDHJA B</text>
+    <text x="100" y="354">KOSTOJA</text>
+  </g>
+  <text x="480" y="219" fill="#C3A25A" fill-opacity="0.85" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.4">VLERËSIMI</text>
+
+  <!-- small port marks on each module -->
+  <g fill="#43856E" fill-opacity="0.7">
+    <rect x="207" y="175" width="6" height="6" rx="1"/>
+    <rect x="267" y="135" width="6" height="6" rx="1"/>
+    <rect x="267" y="285" width="6" height="6" rx="1"/>
+    <rect x="397" y="135" width="6" height="6" rx="1"/>
+    <rect x="397" y="285" width="6" height="6" rx="1"/>
+  </g>
+  <rect x="457" y="210" width="6" height="6" rx="1" fill="#C3A25A" fill-opacity="0.8"/>
+
+  <!-- verification points on the routes -->
+  <g>
+    <circle cx="240" cy="138" r="13" fill="#0B1512" stroke="#C3A25A" stroke-opacity="0.6" stroke-width="1.4"/>
+    <circle cx="240" cy="288" r="13" fill="#0B1512" stroke="#C3A25A" stroke-opacity="0.6" stroke-width="1.4"/>
+    <circle cx="430" cy="213" r="13" fill="#0B1512" stroke="#C3A25A" stroke-opacity="0.6" stroke-width="1.4"/>
+  </g>
+  <g fill="none" stroke="#43856E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m234 138 4 4 8-9"/>
+    <path d="m234 288 4 4 8-9"/>
+    <path d="m424 213 4 4 8-9"/>
+  </g>
+
+  <!-- callouts -->
+  <g fill="none" stroke="#C3A25A" stroke-opacity="0.34" stroke-width="1">
+    <path d="M240 125V80h72"/>
+    <path d="M530 175v-52h58"/>
+  </g>
+  <g fill="#F5F2E9" fill-opacity="0.34" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.4">
+    <text x="318" y="76">KONTROLL SPEC.</text>
+    <text x="594" y="119">KRAHASIM</text>
+  </g>
+
+  <!-- dimension line: the comparison span -->
+  <g fill="none" stroke="#C3A25A" stroke-opacity="0.45" stroke-width="1">
+    <path d="M80 440h520"/>
+    <path d="M80 432v16M270 432v16M460 432v16M600 432v16"/>
+  </g>
+  <g fill="#C3A25A" fill-opacity="0.55" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.4">
+    <text x="150" y="466">HYRJE</text>
+    <text x="330" y="466">ALTERNATIVAT</text>
+    <text x="500" y="466">VENDIMI</text>
+  </g>
+
+  <path d="M0 1h720" stroke="url(#sweep3)" stroke-width="2" stroke-opacity="0.55"/>
+</svg>

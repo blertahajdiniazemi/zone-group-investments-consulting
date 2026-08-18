@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" role="img" aria-label="Diagram abstrakt i strukturimit të një investimi në faza.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101B17"/>
+      <stop offset="100%" stop-color="#0B1512"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#43856E"/>
+      <stop offset="100%" stop-color="#C3A25A"/>
+    </linearGradient>
+    <linearGradient id="col" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#43856E" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#43856E" stop-opacity="0.30"/>
+    </linearGradient>
+    <linearGradient id="colGold" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#C3A25A" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#C3A25A" stop-opacity="0.34"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="76%" cy="22%" r="58%">
+      <stop offset="0%" stop-color="#43856E" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#43856E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="720" height="540" fill="url(#bg)"/>
+  <rect width="720" height="540" fill="url(#halo)"/>
+
+  <!-- planning grid -->
+  <g stroke="#F5F2E9" stroke-opacity="0.05" stroke-width="1">
+    <path d="M60 0v540M150 0v540M240 0v540M330 0v540M420 0v540M510 0v540M600 0v540M690 0v540"/>
+    <path d="M0 60h720M0 150h720M0 240h720M0 330h720M0 420h720"/>
+  </g>
+
+  <!-- phase columns: each stage commits more, and is taller than the last -->
+  <g>
+    <rect x="96"  y="366" width="62" height="98"  rx="6" fill="url(#col)" stroke="#43856E" stroke-opacity="0.34"/>
+    <rect x="186" y="322" width="62" height="142" rx="6" fill="url(#col)" stroke="#43856E" stroke-opacity="0.34"/>
+    <rect x="276" y="268" width="62" height="196" rx="6" fill="url(#col)" stroke="#43856E" stroke-opacity="0.34"/>
+    <rect x="366" y="222" width="62" height="242" rx="6" fill="url(#col)" stroke="#43856E" stroke-opacity="0.34"/>
+    <rect x="456" y="168" width="62" height="296" rx="6" fill="url(#col)" stroke="#43856E" stroke-opacity="0.34"/>
+    <rect x="546" y="118" width="62" height="346" rx="6" fill="url(#colGold)" stroke="#C3A25A" stroke-opacity="0.44"/>
+  </g>
+
+  <!-- base line -->
+  <path d="M70 464h580" stroke="#F5F2E9" stroke-opacity="0.16" stroke-width="1"/>
+
+  <!-- the decision path across the phases -->
+  <path d="M127 366 L217 322 L307 268 L397 222 L487 168 L577 118"
+        fill="none" stroke="url(#sweep)" stroke-width="2.4"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- decision points -->
+  <g fill="#0B1512" stroke="#43856E" stroke-width="2.4">
+    <circle cx="127" cy="366" r="6"/>
+    <circle cx="217" cy="322" r="6"/>
+    <circle cx="307" cy="268" r="6"/>
+    <circle cx="397" cy="222" r="6"/>
+    <circle cx="487" cy="168" r="6"/>
+  </g>
+  <circle cx="577" cy="118" r="7.5" fill="#0B1512" stroke="#C3A25A" stroke-width="2.8"/>
+
+  <!-- hairline callouts -->
+  <g fill="none" stroke="#C3A25A" stroke-opacity="0.42" stroke-width="1">
+    <path d="M577 100V72h58"/>
+    <path d="M127 348v-26h-48"/>
+  </g>
+  <g fill="#F5F2E9" fill-opacity="0.34" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.6">
+    <text x="641" y="76">FAZA VI</text>
+    <text x="26" y="326">FAZA I</text>
+  </g>
+
+  <!-- top edge accent -->
+  <path d="M0 1h720" stroke="url(#sweep)" stroke-width="2" stroke-opacity="0.55"/>
+</svg>

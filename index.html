@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zone Group Investments &amp; Consulting — Investime, këshillim dhe menaxhim projektesh</title>
+<meta name="description" content="Zone Group Investments &amp; Consulting — investime, këshillim biznesor dhe teknik, menaxhim projektesh dhe zhvillim strategjik për kompani, investitorë dhe projekte në Kosovë.">
+<meta name="theme-color" content="#09120F">
+<meta property="og:title" content="Zone Group Investments &amp; Consulting">
+<meta property="og:description" content="Nga mundësia te investimi. Nga strategjia te realizimi. Analizë, planifikim, koordinim dhe zbatim për projekte me ambicie afatgjatë.">
+<meta property="og:locale" content="sq_AL">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://investments-consulting.zonegroup-ks.com/">
+<link rel="canonical" href="https://investments-consulting.zonegroup-ks.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className += " js";</script>
+</head>
+<body>
+
+<!-- ============================================================
+     Ambient field. A planning grid creeping up and to the right,
+     with two very soft colour fields far behind it.
+     ============================================================ -->
+<div class="ambient" aria-hidden="true">
+  <span class="ambient__glow ambient__glow--primary"></span>
+  <span class="ambient__glow ambient__glow--secondary"></span>
+  <span class="ambient__grid"></span>
+  <span class="ambient__grain"></span>
+</div>
+
+<!-- ============================================================
+     Signature: the trajectory spine. One node per section; it fills
+     as you descend and names the section you are reading.
+     ============================================================ -->
+<nav class="spine" id="spine" aria-label="Progresi i faqes">
+  <div class="spine__rail" id="spineRail" style="height:300px">
+    <span class="spine__fill" id="spineFill"></span>
+    <ul class="spine__nodes" id="spineNodes"></ul>
+  </div>
+  <span class="spine__label" id="spineLabel"></span>
+</nav>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="wordmark" href="#top" aria-label="Zone Group Investments and Consulting — ballina">
+      <span class="wordmark__zone">ZONE</span>
+      <span class="wordmark__node" aria-hidden="true"></span>
+      <span class="wordmark__rest">Investments &amp; Consulting</span>
+    </a>
+
+    <nav class="nav" aria-label="Menyja kryesore">
+      <a class="nav__link" href="#sherbimet">Shërbimet</a>
+      <a class="nav__link" href="#procesi">Procesi</a>
+      <a class="nav__link" href="#investime">Investime</a>
+      <a class="nav__link" href="#projekte">Menaxhim projektesh</a>
+      <a class="nav__link" href="#pse">Pse ne</a>
+      <a class="nav__link" href="#kontakt">Kontakti</a>
+    </nav>
+
+    <a class="btn btn--primary btn--sm topbar__cta" href="#kontakt">
+      <span class="btn__glide" aria-hidden="true"></span>
+      Kërko konsultim
+    </a>
+
+    <button class="menubtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Hap menynë">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="menu" id="menu">
+    <div class="menu__inner">
+      <a class="menu__link" href="#sherbimet">Shërbimet</a>
+      <a class="menu__link" href="#procesi">Nga ideja te realizimi</a>
+      <a class="menu__link" href="#investime">Investime</a>
+      <a class="menu__link" href="#keshillim">Këshillim biznesor</a>
+      <a class="menu__link" href="#projekte">Menaxhim projektesh</a>
+      <a class="menu__link" href="#teknik">Këshillim teknik</a>
+      <a class="menu__link" href="#strategji">Zhvillim strategjik</a>
+      <a class="menu__link" href="#pse">Pse ne</a>
+      <a class="menu__link" href="#si">Si funksionon</a>
+      <a class="btn btn--primary menu__cta" href="#kontakt">
+        <span class="btn__glide" aria-hidden="true"></span>
+        Kërko konsultim
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ===========================================================
+     HERO
+     =========================================================== -->
+<section class="hero" id="top" data-spine="Ballina">
+  <div class="hero__inner">
+    <div class="hero__col">
+      <p class="eyebrow reveal" data-delay="0">Zone Group Investments &amp; Consulting</p>
+
+      <h1 class="hero__title reveal" data-delay="1">
+        <span class="hero__line">Strategji që</span>
+        <span class="hero__line hero__line--sweep">krijon vlerë.</span>
+      </h1>
+
+      <p class="hero__tagline reveal" data-delay="2">
+        Analizojmë mundësitë, strukturojmë strategjinë dhe mbështesim realizimin — nga ideja e parë deri te zhvillimi i projektit. Investime, këshillim biznesor dhe teknik, menaxhim projektesh dhe zhvillim strategjik për kompani, investitorë dhe projekte me ambicie afatgjatë.
+      </p>
+
+      <div class="hero__actions reveal" data-delay="3">
+        <a class="btn btn--primary" href="#kontakt">
+          <span class="btn__glide" aria-hidden="true"></span>
+          Kërko konsultim
+        </a>
+        <a class="btn btn--secondary" href="#sherbimet">Shiko shërbimet</a>
+      </div>
+
+      <dl class="hero__facts reveal" data-delay="4" id="heroFacts"></dl>
+    </div>
+
+    <!-- The company's own argument, drawn: opportunity climbing to
+         growth. Not a financial chart — see the note beneath it. -->
+    <figure class="chart reveal" data-delay="2" id="heroChart">
+      <div class="chart__head">
+        <span class="chart__label">Nga mundësia te rritja</span>
+        <span class="chart__value">Qasja jonë</span>
+      </div>
+
+      <svg class="chart__svg" viewBox="0 0 420 215" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Diagram i qasjes: mundësia, analiza, strategjia, investimi, realizimi, rritja.">
+        <defs>
+          <linearGradient id="zoneSweep" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0%" stop-color="#43856E"/>
+            <stop offset="100%" stop-color="#C3A25A"/>
+          </linearGradient>
+          <linearGradient id="zoneFade" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#43856E" stop-opacity="0.26"/>
+            <stop offset="100%" stop-color="#43856E" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+
+        <line class="chart__grid" x1="12" y1="45"  x2="408" y2="45"/>
+        <line class="chart__grid" x1="12" y1="95"  x2="408" y2="95"/>
+        <line class="chart__grid" x1="12" y1="145" x2="408" y2="145"/>
+        <line class="chart__grid" x1="12" y1="195" x2="408" y2="195"/>
+
+        <path class="chart__area" d="M20,182 C58,178 62,166 96,160 C130,154 142,142 172,132 C202,122 218,114 248,106 C278,98 296,82 324,68 C352,54 372,44 400,34 L400,195 L20,195 Z"/>
+
+        <path class="chart__path" pathLength="100" d="M20,182 C58,178 62,166 96,160 C130,154 142,142 172,132 C202,122 218,114 248,106 C278,98 296,82 324,68 C352,54 372,44 400,34"/>
+
+        <circle class="chart__dot" cx="20"  cy="182" r="4.5"/>
+        <circle class="chart__dot" cx="96"  cy="160" r="4.5"/>
+        <circle class="chart__dot" cx="172" cy="132" r="4.5"/>
+        <circle class="chart__dot" cx="248" cy="106" r="4.5"/>
+        <circle class="chart__dot" cx="324" cy="68"  r="4.5"/>
+        <circle class="chart__dot chart__dot--last" cx="400" cy="34" r="5.5"/>
+      </svg>
+
+      <div class="chart__legend" aria-hidden="true">
+        <span>Mundësia</span>
+        <span>Analiza</span>
+        <span>Strategjia</span>
+        <span>Investimi</span>
+        <span>Realizimi</span>
+        <span>Rritja</span>
+      </div>
+
+      <figcaption class="chart__note">
+        Diagrami paraqet mënyrën se si punojmë me një projekt. Nuk përfaqëson performancë financiare dhe nuk parashikon rezultate.
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ===========================================================
+     SHËRBIMET
+     =========================================================== -->
+<section class="section" id="sherbimet" data-spine="Shërbimet">
+  <div class="section__inner">
+    <div class="section__head reveal">
+      <p class="eyebrow">Shërbimet tona</p>
+      <h2 class="section__title">Tetë mënyra si mund të ndihmojmë</h2>
+      <p class="section__lede">
+        Çdo angazhim fillon me të njëjtën pyetje: çfarë vendimi duhet marrë dhe çfarë informacioni mungon për ta marrë atë. Shërbimet më poshtë kombinohen sipas nevojës — rrallë përdoret vetëm njëri.
+      </p>
+    </div>
+
+    <div class="grid" id="servicesGrid"></div>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ===========================================================
+     PROCESI
+     =========================================================== -->
+<section class="section" id="procesi" data-spine="Procesi">
+  <div class="section__inner">
+    <div class="section__head section__head--wide reveal">
+      <p class="eyebrow">Nga ideja te realizimi</p>
+      <h2 class="section__title">Një rrugë e vetme, tetë pika kontrolli</h2>
+      <p class="section__lede">
+        Mund të hyjmë në çdo pikë të kësaj rruge — disa klientë vijnë me një ide, të tjerë me një projekt që ka ngecur. Ajo që nuk ndryshon është radha: asnjë fazë nuk fillon pa u mbyllur pyetjet e asaj para saj.
+      </p>
+    </div>
+
+    <div class="track reveal" id="track">
+      <div class="track__rail" aria-hidden="true">
+        <span class="track__progress"></span>
+      </div>
+      <ol class="track__list" id="trackList"></ol>
+    </div>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ===========================================================
+     INVESTIME
+     =========================================================== -->
+<section class="section" id="investime" data-spine="Investime">
+  <div class="section__inner">
+    <div class="split split--wide-left">
+      <div class="reveal">
+        <p class="eyebrow">Investime</p>
+        <h2 class="section__title">Kapitali ka më shumë vlerë kur drejtohet me strategji.</h2>
+        <p class="section__lede">
+          Nuk ofrojmë produkte financiare dhe nuk premtojmë kthim. Punojmë me investime reale — projekte, ndërtesa, infrastrukturë, biznese dhe asete industriale — ku vlera krijohet nga vlerësimi i saktë, struktura e duhur dhe zbatimi i disiplinuar.
+        </p>
+        <p class="section__lede" style="margin-top:14px">
+          Roli ynë është të bëjmë të dukshme atë që zakonisht mbetet e nënkuptuar: mbi çfarë supozimesh mbahet projekti, çfarë ndodh nëse ato nuk qëndrojnë, dhe cilat janë kushtet për të vazhduar në fazën tjetër.
+        </p>
+        <div class="hero__actions" style="margin-top:28px">
+          <a class="btn btn--secondary" href="#kontakt">Diskuto projektin</a>
+        </div>
+      </div>
+
+      <figure class="plate split__figure reveal" data-delay="1">
+        <img src="images/investime.svg" alt="Diagram abstrakt i strukturimit të një investimi në faza." loading="lazy" width="720" height="540">
+        <figcaption class="plate__caption">Strukturim në faza</figcaption>
+      </figure>
+    </div>
+
+    <div class="tiles reveal" style="margin-top:52px">
+      <div class="tile">
+        <span class="tile__label">Vlerësim</span>
+        <p class="tile__text">Çfarë është realisht projekti, çfarë kërkon dhe në cilën gjendje ndodhet.</p>
+      </div>
+      <div class="tile">
+        <span class="tile__label">Potencial</span>
+        <p class="tile__text">Kërkesa, tregu dhe hapësira për zhvillim, e vlerësuar me skenarë.</p>
+      </div>
+      <div class="tile">
+        <span class="tile__label">Risk</span>
+        <p class="tile__text">Rreziqet teknike, komerciale dhe kohore, të renditura sipas ndikimit.</p>
+      </div>
+      <div class="tile">
+        <span class="tile__label">Strategji</span>
+        <p class="tile__text">Struktura e investimit, fazat dhe pikat ku merret vendimi për të vazhduar.</p>
+      </div>
+      <div class="tile">
+        <span class="tile__label">Zhvillim</span>
+        <p class="tile__text">Koordinimi i palëve dhe ndjekja e projektit gjatë zbatimit.</p>
+      </div>
+      <div class="tile">
+        <span class="tile__label">Vlerë afatgjatë</span>
+        <p class="tile__text">Kosto operative, mirëmbajtje dhe kapacitet për zhvillim pas fazës së parë.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ===========================================================
+     KËSHILLIM BIZNESOR
+     =========================================================== -->
+<section class="section" id="keshillim" data-spine="Këshillim">
+  <div class="section__inner">
+    <div class="section__head section__head--wide reveal">
+      <p class="eyebrow">Këshillim biznesor</p>
+      <h2 class="section__title">Vendime më të mira fillojnë me analizë më të mirë.</h2>
+      <p class="section__lede">
+        Puna këtu ndjek gjashtë hapa. Secili ngrihet mbi atë të mëparshmin — dhe asnjëri nuk kapërcehet, sepse strategjia e ndërtuar mbi një pamje të pasaktë të gjendjes aktuale kushton më shumë se mungesa e strategjisë.
+      </p>
+    </div>
+
+    <div class="chain reveal" id="chain"></div>
+
+    <div class="panels reveal" style="margin-top:56px">
+      <div class="panel">
+        <h3 class="panel__title">Çfarë analizojmë</h3>
+        <p class="panel__lede">Fillojmë nga ajo që tashmë ndodh brenda kompanisë, jo nga një model i gatshëm.</p>
+        <ul class="marklist">
+          <li>Struktura e biznesit dhe modeli i të ardhurave</li>
+          <li>Proceset kryesore dhe pikat ku ndalet puna</li>
+          <li>Përgjegjësitë dhe mënyra si merren vendimet</li>
+          <li>Performanca aktuale dhe çfarë matet realisht</li>
+          <li>Pozicioni në treg dhe konkurrenca</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3 class="panel__title">Çfarë ndryshon pas kësaj</h3>
+        <p class="panel__lede">Rezultatet janë praktike dhe të verifikueshme brenda kompanisë suaj.</p>
+        <ul class="marklist marklist--gold">
+          <li>Strukturë më e qartë e përgjegjësive</li>
+          <li>Prioritete të renditura, me arsye të shkruara</li>
+          <li>Vendimmarrje më e shpejtë dhe më e informuar</li>
+          <li>Rritje e planifikuar në faza, jo e rastësishme</li>
+          <li>Përdorim më efikas i burimeve ekzistuese</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ===========================================================
+     MENAXHIM PROJEKTESH
+     =========================================================== -->
+<section class="section" id="projekte" data-spine="Projekte">
+  <div class="section__inner">
+    <div class="split split--flip">
+      <figure class="plate split__figure reveal">
+        <img src="images/projekte.svg" alt="Diagram abstrakt i fazave dhe pikave të kontrollit të një projekti." loading="lazy" width="720" height="540">
+        <figcaption class="plate__caption">Faza dhe pika kontrolli</figcaption>
+      </figure>
+
+      <div class="reveal" data-delay="1">
+        <p class="eyebrow">Menaxhim projektesh</p>
+        <h2 class="section__title">Nga plani te realizimi — me kontroll në çdo fazë.</h2>
+        <p class="section__lede">
+          Marrim përgjegjësi për ecurinë e projektit, jo vetëm për këshillën. Objektivat fiksohen në fillim, ndryshimet kalojnë përmes një procesi të qartë, dhe progresi raportohet rregullisht — që kur diçka del jashtë planit, ta mësoni herët dhe me alternativa.
+        </p>
+        <p class="section__lede" style="margin-top:14px">
+          Koordinojmë ekipet e brendshme, kontraktorët dhe furnitorët, dhe mbajmë një pikë të vetme përgjegjësie për pronarin e projektit.
+        </p>
+      </div>
+    </div>
+
+    <div class="board reveal" id="board" style="margin-top:52px">
+      <div class="board__head">
+        <p class="board__title">Çfarë mbahet nën kontroll</p>
+        <span class="board__status">Në çdo projekt</span>
+      </div>
+      <div class="phases" id="phases"></div>
+      <ul class="board__rows" id="controls"></ul>
+    </div>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ===========================================================
+     KËSHILLIM TEKNIK
+     =========================================================== -->
+<section class="section" id="teknik" data-spine="Teknik">
+  <div class="section__inner">
+    <div class="split">
+      <div class="reveal">
+        <p class="eyebrow">Këshillim teknik</p>
+        <h2 class="section__title">Strategjia duhet të funksionojë edhe në praktikë.</h2>
+        <p class="section__lede">
+          Një plan biznesi qëndron ose bie mbi supozime teknike: sa kushton realisht, sa zgjat, çfarë kërkon për mirëmbajtje dhe a e mban kapaciteti. Kontrollojmë specifikimet, krahasojmë zgjidhjet dhe e përkthejmë rezultatin në gjuhë që vendimmarrësi mund ta përdorë.
+        </p>
+
+        <ul class="marklist marklist--split" style="margin-top:28px">
+          <li>Analizë teknike dhe vlerësim i sistemeve</li>
+          <li>Kontroll i specifikimeve dhe i projekteve</li>
+          <li>Krahasim i zgjidhjeve alternative</li>
+          <li>Analizë e kostos përballë funksionalitetit</li>
+          <li>Koordinim me inxhinierë dhe kontraktorë</li>
+          <li>Mbështetje në procese tenderimi</li>
+        </ul>
+
+        <p class="microlabel" style="margin:34px 0 14px">Fusha ku punojmë</p>
+        <ul class="tags" id="sectors"></ul>
+      </div>
+
+      <figure class="plate split__figure reveal" data-delay="1">
+        <img src="images/teknik.svg" alt="Diagram abstrakt teknik me prerje, kuota dhe pika verifikimi." loading="lazy" width="720" height="540">
+        <figcaption class="plate__caption">Verifikim teknik</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ===========================================================
+     ZHVILLIM STRATEGJIK
+     =========================================================== -->
+<section class="section" id="strategji" data-spine="Strategji">
+  <div class="section__inner">
+    <div class="section__head section__head--wide reveal">
+      <p class="eyebrow">Zhvillim strategjik</p>
+      <h2 class="section__title">Strategji që e kthen vizionin në drejtim të qartë.</h2>
+      <p class="section__lede">
+        Strategjia është një radhë vendimesh për atë ku shkojnë burimet — dhe, po aq e rëndësishme, ku nuk shkojnë. Punojmë me horizont disavjeçar, por me hapa që fillojnë këtë tremujor.
+      </p>
+    </div>
+
+    <div class="panels reveal">
+      <div class="panel">
+        <h3 class="panel__title">Tregje të reja</h3>
+        <p class="panel__lede">Vlerësim i mundësisë për hyrje: kërkesa, kushtet, kostot e hyrjes dhe koha deri në operim.</p>
+      </div>
+      <div class="panel">
+        <h3 class="panel__title">Zgjerim dhe kapacitete</h3>
+        <p class="panel__lede">Planifikim i rritjes së kapacitetit, i investimeve të nevojshme dhe i radhës së tyre.</p>
+      </div>
+      <div class="panel">
+        <h3 class="panel__title">Shërbime dhe produkte të reja</h3>
+        <p class="panel__lede">Zhvillim i ofertës ekzistuese dhe testim i saj para se të angazhohen burime të mëdha.</p>
+      </div>
+      <div class="panel">
+        <h3 class="panel__title">Partneritete</h3>
+        <p class="panel__lede">Identifikim i partnerëve të mundshëm dhe strukturim i bashkëpunimit me role të qarta.</p>
+      </div>
+      <div class="panel">
+        <h3 class="panel__title">Ristrukturim</h3>
+        <p class="panel__lede">Riorganizim i strukturës dhe i përgjegjësive kur modeli aktual ka arritur kufirin e vet.</p>
+      </div>
+      <div class="panel">
+        <h3 class="panel__title">Prioritizim i investimeve</h3>
+        <p class="panel__lede">Renditje e projekteve sipas ndikimit, rrezikut dhe kohës deri në rezultat.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ===========================================================
+     FIZIBILITET DHE DUE DILIGENCE
+     =========================================================== -->
+<section class="section" id="verifikim" data-spine="Verifikim">
+  <div class="section__inner">
+    <div class="section__head section__head--wide reveal">
+      <p class="eyebrow">Fizibilitet dhe Due Diligence</p>
+      <h2 class="section__title">Vendime më të sigurta kërkojnë verifikim të thelluar.</h2>
+      <p class="section__lede">
+        Dy pyetje të ndryshme, që shpesh ngatërrohen. Fizibiliteti pyet nëse projekti ka kuptim. Due diligence pyet nëse ajo që ju është prezantuar qëndron. Të dyja bëhen para se të angazhohen mjetet.
+      </p>
+    </div>
+
+    <div class="panels reveal">
+      <div class="panel">
+        <h3 class="panel__title">Analizë fizibiliteti</h3>
+        <p class="panel__lede">Para investimit, duhet të kuptohet nëse projekti ka kuptim — dhe nën cilat kushte.</p>
+        <ul class="marklist">
+          <li>Kosto dhe burime të nevojshme</li>
+          <li>Kërkesa dhe potenciali i tregut</li>
+          <li>Kërkesa teknike dhe kufizime</li>
+          <li>Afate realiste dhe varësi mes fazave</li>
+          <li>Rreziqet kryesore</li>
+          <li>Skenarë zhvillimi dhe analizë ndjeshmërie</li>
+        </ul>
+        <p class="chart__note" style="margin-top:18px">
+          Skenarët nuk janë parashikime. Ata tregojnë çfarë ndodh nëse supozimet ndryshojnë.
+        </p>
+      </div>
+
+      <div class="panel">
+        <h3 class="panel__title">Due Diligence</h3>
+        <p class="panel__lede">Kontroll i pavarur komercial dhe teknik i asaj që po blini ose financoni.</p>
+        <ul class="marklist marklist--gold">
+          <li>Dokumentacion dhe status</li>
+          <li>Gjendje teknike</li>
+          <li>Kosto të mundshme shtesë</li>
+          <li>Kërkesa për investime pasuese</li>
+          <li>Analizë e performancës së deritanishme</li>
+          <li>Kontroll i supozimeve të projektit</li>
+        </ul>
+        <p class="chart__note" style="margin-top:18px">
+          Gjetjet dorëzohen të renditura sipas rëndësisë, me çështjet që duhen zgjidhur para nënshkrimit.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ===========================================================
+     OPTIMIZIM OPERACIONAL
+     =========================================================== -->
+<section class="section" id="operimi" data-spine="Operimi">
+  <div class="section__inner">
+    <div class="split split--wide-left">
+      <div class="reveal">
+        <p class="eyebrow">Optimizim operacional</p>
+        <h2 class="section__title">Rritja nuk vjen vetëm nga më shumë të ardhura — por edhe nga operim më i mirë.</h2>
+        <p class="section__lede">
+          Për kompanitë që tashmë punojnë, përmirësimi më i shpejtë rrallë është një treg i ri. Është heqja e humbjeve në atë që bëhet çdo ditë: punë që përsëritet, vendime që presin, kosto që nuk i sheh askush deri në fund të vitit.
+        </p>
+        <p class="section__lede" style="margin-top:14px">
+          Ndjekim proceset ashtu si ndodhin realisht — jo si janë të shkruara — dhe rindërtojmë përgjegjësitë dhe raportimin që vendimet të merren aty ku ka informacion.
+        </p>
+      </div>
+
+      <div class="panel reveal" data-delay="1">
+        <h3 class="panel__title">Ku fillojmë</h3>
+        <p class="panel__lede">Gjashtë fusha që japin rezultatin më të shpejtë të matshëm.</p>
+        <ul class="marklist">
+          <li>Analizë e proceseve dhe e rrjedhës së punës</li>
+          <li>Identifikim i pikave ku humbet kohë dhe kosto</li>
+          <li>Riorganizim i përgjegjësive</li>
+          <li>KPI që maten realisht dhe raportohen rregullisht</li>
+          <li>Procese vendimmarrjeje me afate</li>
+          <li>Planifikim i kapaciteteve dhe kontroll i kostove</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ===========================================================
+     PSE ZONE INVESTMENTS & CONSULTING
+     =========================================================== -->
+<section class="section" id="pse" data-spine="Pse ne">
+  <div class="section__inner">
+    <div class="section__head section__head--wide reveal">
+      <p class="eyebrow">Pse Zone Investments &amp; Consulting</p>
+      <h2 class="section__title">Analizë e strukturuar, e ndjekur deri në zbatim</h2>
+      <p class="section__lede">
+        Nuk publikojmë shifra për projekte ose klientë pa i verifikuar. Ajo që mund ta vlerësoni para se të angazhoheni është mënyra si punojmë — dhe kjo është përshkruar më poshtë.
+      </p>
+    </div>
+
+    <div class="reasons reveal" id="reasons"></div>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ===========================================================
+     SI FUNKSIONON
+     =========================================================== -->
+<section class="section" id="si" data-spine="Si funksionon">
+  <div class="section__inner">
+    <div class="section__head reveal">
+      <p class="eyebrow">Si funksionon</p>
+      <h2 class="section__title">Nga telefonata e parë te zbatimi</h2>
+      <p class="section__lede">
+        Takimi hyrës është pa kosto dhe pa detyrim. Nëse pas tij vlerësojmë se nuk jemi partneri i duhur për këtë projekt, ju themi.
+      </p>
+    </div>
+
+    <ol class="steps reveal" id="steps"></ol>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ===========================================================
+     KËRKO KONSULTIM
+     =========================================================== -->
+<section class="section" id="kontakt" data-spine="Kontakti">
+  <div class="section__inner">
+    <div class="contact">
+      <div class="reveal">
+        <p class="eyebrow">Kërko konsultim</p>
+        <h2 class="section__title">Diskutojmë projektin tuaj</h2>
+        <p class="section__lede">
+          Përshkruani shkurt situatën dhe zgjidhni fushat që ju interesojnë. Kthehemi me një propozim për takim hyrës dhe me pyetjet që na duhen për ta përgatitur atë.
+        </p>
+
+        <div class="contact__direct">
+          <a class="contact__line" href="tel:CALL_PHONE_DIGITS">
+            <svg class="contact__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 5.5 5.5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.2 2 2 0 0 1 6.5 3z" stroke-linejoin="round"/>
+            </svg>
+            <span>
+              <span class="contact__line-label">Telefon</span>
+              <span class="contact__line-value" id="contactPhone">—</span>
+            </span>
+          </a>
+
+          <a class="contact__line" href="mailto:EMAIL_ADDRESS" id="contactEmailLink">
+            <svg class="contact__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="m3.5 7 8.5 6 8.5-6" stroke-linecap="round"/>
+            </svg>
+            <span>
+              <span class="contact__line-label">Email</span>
+              <span class="contact__line-value" id="contactEmail">—</span>
+            </span>
+          </a>
+
+          <div class="contact__line">
+            <svg class="contact__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z" stroke-linejoin="round"/>
+              <circle cx="12" cy="10" r="2.5"/>
+            </svg>
+            <span>
+              <span class="contact__line-label">Zyra</span>
+              <span class="contact__line-value" id="contactAddress">—</span>
+            </span>
+          </div>
+
+          <div class="contact__line">
+            <svg class="contact__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="12" cy="12" r="8.5"/>
+              <path d="M12 7.5V12l3 2" stroke-linecap="round"/>
+            </svg>
+            <span>
+              <span class="contact__line-label">Orari</span>
+              <span class="contact__line-value" id="contactHours">—</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <form class="form reveal" data-delay="1" id="requestForm" novalidate>
+        <fieldset style="border:0;padding:0;margin:0">
+          <legend class="form__legend">Për çfarë ju nevojitet mbështetje?</legend>
+          <div class="chips" id="requestChips"></div>
+        </fieldset>
+
+        <div class="fields">
+          <div class="field">
+            <label for="fName">Emri dhe mbiemri</label>
+            <input type="text" id="fName" name="name" autocomplete="name" placeholder="Emri juaj">
+          </div>
+          <div class="field">
+            <label for="fCompany">Kompania ose organizata</label>
+            <input type="text" id="fCompany" name="company" autocomplete="organization" placeholder="Opsionale">
+          </div>
+          <div class="field">
+            <label for="fEmail">Email</label>
+            <input type="email" id="fEmail" name="email" autocomplete="email" placeholder="ju@kompania.com">
+          </div>
+          <div class="field">
+            <label for="fPhone">Telefon</label>
+            <input type="tel" id="fPhone" name="phone" autocomplete="tel" placeholder="+383 …">
+          </div>
+          <div class="field field--full">
+            <label for="fMessage">Përshkrimi i shkurtër</label>
+            <textarea id="fMessage" name="message" placeholder="Për çfarë projekti bëhet fjalë, në cilën fazë ndodhet dhe çfarë vendimi duhet marrë."></textarea>
+          </div>
+        </div>
+
+        <button class="btn btn--primary btn--wide" type="submit">
+          <span class="btn__glide" aria-hidden="true"></span>
+          Dërgo kërkesën
+        </button>
+
+        <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+
+        <p class="form__note">
+          Kërkesa hapet në programin tuaj të email-it, që të shihni çfarë dërgohet para se ta dërgoni. Asnjë e dhënë nuk ruhet në këtë faqe.
+        </p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===========================================================
+     PROJEKTE / RASTE STUDIMORE
+
+     Kjo pjesë është lënë e pabotuar me qëllim: raste studimore
+     shtohen vetëm kur ka të dhëna reale dhe leje nga klienti.
+     Udhëzimet për ta aktivizuar janë në README.md.
+     =========================================================== -->
+
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__top">
+      <div>
+        <span class="wordmark">
+          <span class="wordmark__zone">ZONE</span>
+          <span class="wordmark__node" aria-hidden="true"></span>
+          <span class="wordmark__rest">Investments &amp; Consulting</span>
+        </span>
+        <p class="footer__blurb">
+          Investime, këshillim biznesor dhe teknik, menaxhim projektesh dhe zhvillim strategjik. Pjesë e Zone Group.
+        </p>
+      </div>
+
+      <div>
+        <p class="footer__heading">Shërbimet</p>
+        <ul class="footer__list">
+          <li><a href="#investime">Investime</a></li>
+          <li><a href="#keshillim">Këshillim biznesor</a></li>
+          <li><a href="#teknik">Këshillim teknik</a></li>
+          <li><a href="#projekte">Menaxhim projektesh</a></li>
+          <li><a href="#strategji">Zhvillim strategjik</a></li>
+          <li><a href="#verifikim">Fizibilitet dhe Due Diligence</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__heading">Kontakti</p>
+        <ul class="footer__list">
+          <li><a href="tel:CALL_PHONE_DIGITS" id="footerPhone">—</a></li>
+          <li><a href="mailto:EMAIL_ADDRESS" id="footerEmail">—</a></li>
+          <li id="footerAddress">—</li>
+          <li id="footerHours">—</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> Zone Group Investments &amp; Consulting</span>
+      <span>Baza Prishtinë &amp; Mitrovicë</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Detail panel for services -->
+<div class="detail" id="detail" hidden>
+  <div class="detail__backdrop" data-close></div>
+  <div class="detail__panel" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <button class="detail__close" type="button" data-close aria-label="Mbyll">&times;</button>
+    <div class="detail__scroll" id="detailBody"></div>
+  </div>
+</div>
+
+<script src="content.js"></script>
+<script src="script.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
