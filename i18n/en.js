@@ -161,10 +161,7 @@ window.ZGI18N && ZGI18N.add({
     "Orari": "Hours",
     "Për çfarë ju nevojitet mbështetje?": "What do you need support with?",
     "Emri dhe mbiemri": "Full name",
-    "Emri juaj": "Your name",
-    "Kompania ose organizata": "Company or organization",
-    "Opsionale": "Optional",
-    "ju@kompania.com": "you@company.com",
+    "Kompania ose organizata (opsionale)": "Company or organization (optional)",
     "Përshkrimi i shkurtër": "Short description",
     "Për çfarë projekti bëhet fjalë, në cilën fazë ndodhet dhe çfarë vendimi duhet marrë.": "What project it is, what phase it is in and what decision needs to be made.",
     "Dërgo kërkesën": "Send request",
@@ -339,6 +336,16 @@ window.ZGI18N && ZGI18N.add({
     /* ---- composed at runtime / other ---- */
     "Shërbim": "Service",
     "Shërbimet e zgjedhura:": "Selected services:"
+  },
+  /* Form hints. A hint can share its label's Albanian words yet need
+     other English (label "Full name", hint "First and last name"),
+     so the hints are listed here for the placeholder only. */
+  attributes: {
+    placeholder: {
+      "Emri dhe mbiemri": "First and last name",
+      "Emri i kompanisë": "Company name",
+      "emri@kompania.com": "name@company.com"
+    }
   },
   /* Illustrations that contain Albanian words */
   assets: {

@@ -1704,8 +1704,10 @@ a.contact__line:hover { border-color: var(--primary-edge); transform: translateX
 
 .field textarea { min-height: 118px; resize: vertical; line-height: 1.55; }
 
+/* Form hints: muted but readable (5:1 on the field), same treatment
+   on every Zone Group form. */
 .field input::placeholder,
-.field textarea::placeholder { color: var(--fg-faint); }
+.field textarea::placeholder { color: #838680; opacity: 1; }
 
 .field input:focus,
 .field textarea:focus {
