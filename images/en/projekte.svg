@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" role="img" aria-label="Diagram abstrakt i fazave dhe pikave të kontrollit të një projekti.">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101B17"/>
+      <stop offset="100%" stop-color="#0B1512"/>
+    </linearGradient>
+    <linearGradient id="sweep2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#43856E"/>
+      <stop offset="100%" stop-color="#C3A25A"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#43856E" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#43856E" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="barGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C3A25A" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#C3A25A" stop-opacity="0.20"/>
+    </linearGradient>
+    <radialGradient id="halo2" cx="22%" cy="18%" r="60%">
+      <stop offset="0%" stop-color="#43856E" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#43856E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="720" height="540" fill="url(#bg2)"/>
+  <rect width="720" height="540" fill="url(#halo2)"/>
+
+  <!-- phase gridlines -->
+  <g stroke="#F5F2E9" stroke-opacity="0.07" stroke-width="1">
+    <path d="M150 74v392M264 74v392M378 74v392M492 74v392M606 74v392"/>
+  </g>
+  <path d="M64 74v392" stroke="#F5F2E9" stroke-opacity="0.16" stroke-width="1"/>
+  <path d="M64 466h592" stroke="#F5F2E9" stroke-opacity="0.16" stroke-width="1"/>
+
+  <g fill="#F5F2E9" fill-opacity="0.30" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.4">
+    <text x="76"  y="60" textLength="70" lengthAdjust="spacing">INITIATION</text>
+    <text x="162" y="60">PLANNING</text>
+    <text x="276" y="60">EXECUTION</text>
+    <text x="390" y="60">CONTROL</text>
+    <text x="504" y="60">CLOSURE</text>
+  </g>
+
+  <!-- work bars, each starting where the previous one has enough progress -->
+  <g>
+    <rect x="76"  y="112" width="152" height="16" rx="8" fill="url(#bar)"/>
+    <rect x="150" y="152" width="200" height="16" rx="8" fill="url(#bar)"/>
+    <rect x="228" y="192" width="242" height="16" rx="8" fill="url(#bar)"/>
+    <rect x="264" y="232" width="188" height="16" rx="8" fill="url(#bar)"/>
+    <rect x="340" y="272" width="228" height="16" rx="8" fill="url(#bar)"/>
+    <rect x="416" y="312" width="152" height="16" rx="8" fill="url(#bar)"/>
+    <rect x="492" y="352" width="132" height="16" rx="8" fill="url(#barGold)"/>
+  </g>
+
+  <!-- dependency links -->
+  <g stroke="#F5F2E9" stroke-opacity="0.20" stroke-width="1" fill="none">
+    <path d="M228 128v16h-70v8"/>
+    <path d="M350 168v16h-114v8"/>
+    <path d="M470 208v16h-198v8"/>
+    <path d="M452 248v16h-104v8"/>
+    <path d="M568 288v16h-144v8"/>
+    <path d="M568 328v16h-68v8"/>
+  </g>
+
+  <!-- milestones -->
+  <g fill="#0B1512" stroke="#43856E" stroke-width="2.2">
+    <rect x="144" y="114" width="12" height="12" transform="rotate(45 150 120)"/>
+    <rect x="258" y="194" width="12" height="12" transform="rotate(45 264 200)"/>
+    <rect x="372" y="274" width="12" height="12" transform="rotate(45 378 280)"/>
+    <rect x="486" y="314" width="12" height="12" transform="rotate(45 492 320)"/>
+  </g>
+  <rect x="600" y="354" width="14" height="14" transform="rotate(45 607 361)" fill="#0B1512" stroke="#C3A25A" stroke-width="2.6"/>
+
+  <!-- today marker -->
+  <path d="M378 74v392" stroke="#C3A25A" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="4 6"/>
+
+  <!-- control readout, deliberately unlabelled with figures -->
+  <g>
+    <rect x="64" y="404" width="592" height="1" fill="#F5F2E9" fill-opacity="0.10"/>
+    <g fill="#F5F2E9" fill-opacity="0.26" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.4">
+      <text x="64"  y="432">SCOPE</text>
+      <text x="180" y="432">BUDGET</text>
+      <text x="308" y="432">SCHEDULE</text>
+      <text x="428" y="432">RISKS</text>
+      <text x="556" y="432">REPORTING</text>
+    </g>
+    <g>
+      <rect x="64"  y="444" width="96"  height="3" rx="1.5" fill="url(#sweep2)" opacity="0.85"/>
+      <rect x="180" y="444" width="96"  height="3" rx="1.5" fill="url(#sweep2)" opacity="0.7"/>
+      <rect x="308" y="444" width="96"  height="3" rx="1.5" fill="url(#sweep2)" opacity="0.55"/>
+      <rect x="428" y="444" width="96"  height="3" rx="1.5" fill="url(#sweep2)" opacity="0.4"/>
+      <rect x="556" y="444" width="100" height="3" rx="1.5" fill="url(#sweep2)" opacity="0.28"/>
+    </g>
+  </g>
+
+  <path d="M0 1h720" stroke="url(#sweep2)" stroke-width="2" stroke-opacity="0.55"/>
+</svg>

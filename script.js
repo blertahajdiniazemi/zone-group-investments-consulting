@@ -11,6 +11,9 @@
    ===================================================================== */
 (function () {
   "use strict";
+  /* ZONE GROUP i18n: Albanian text -> visitor's language (zg/zg-i18n.js) */
+  var zgT = (window.ZGI18N && window.ZGI18N.t) || function (s) { return s; };
+
 
   var C = window.ZONE_CONTENT || {};
   var T = C.TEXT || {};
@@ -21,14 +24,14 @@
   /* Which consultation option gets pre-selected when a visitor asks for
      a consultation from inside a service panel. */
   var SERVICE_TO_OPTION = {
-    "investime":              "Investim",
-    "keshillim-biznesor":     "Këshillim biznesor",
-    "keshillim-teknik":       "Këshillim teknik",
-    "menaxhim-projektesh":    "Menaxhim projekti",
-    "zhvillim-strategjik":    "Strategji biznesi",
-    "fizibilitet":            "Fizibilitet",
-    "due-diligence":          "Due Diligence",
-    "optimizim-operacional":  "Optimizim operacional"
+    "investime":              zgT("Investim"),
+    "keshillim-biznesor":     zgT("Këshillim biznesor"),
+    "keshillim-teknik":       zgT("Këshillim teknik"),
+    "menaxhim-projektesh":    zgT("Menaxhim projekti"),
+    "zhvillim-strategjik":    zgT("Strategji biznesi"),
+    "fizibilitet":            zgT("Fizibilitet"),
+    "due-diligence":          zgT("Due Diligence"),
+    "optimizim-operacional":  zgT("Optimizim operacional")
   };
 
   /* ---------------------------------------------------------------
@@ -329,14 +332,14 @@
         return;
       }
 
-      var subject = "Kërkesë për konsultim — " + services.join(", ");
+      var subject = zgT("Kërkesë për konsultim — ") + services.join(", ");
       var body =
-        "Emri: " + name + "\n" +
-        "Kompania: " + (company || "—") + "\n" +
-        "Email: " + (email || "—") + "\n" +
-        "Telefon: " + (phone || "—") + "\n\n" +
-        "Shërbimet e zgjedhura:\n- " + services.join("\n- ") + "\n\n" +
-        "Përshkrimi:\n" + (message || "—") + "\n";
+        zgT("Emri: ") + name + "\n" +
+        zgT("Kompania: ") + (company || "—") + "\n" +
+        zgT("Email: ") + (email || "—") + "\n" +
+        zgT("Telefon: ") + (phone || "—") + "\n\n" +
+        zgT("Shërbimet e zgjedhura:") + "\n- " + services.join("\n- ") + "\n\n" +
+        zgT("Përshkrimi:\n") + (message || "—") + "\n";
 
       status.textContent = T.duke || "Po hapet klienti i email-it…";
 
